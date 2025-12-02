@@ -1,0 +1,123 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffffff;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 20px;
+    border-bottom: 3px solid #ff00b7;
+    
+}
+
+#search {
+    padding: 15px 10px;
+    border: 1px solid #c800ff9c;
+    border-radius: 10px;
+    width: 200px;
+    transition: width 0.4s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+#search:focus {
+    width: 250px; 
+    border-color: #fa17d4;
+    box-shadow: 0 0 8px #ff00c3;
+    outline: none; 
+}
+.nav-links{
+  display: flex;
+  gap: 20px;
+  align-items: center;
+
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: black;
+    margin: 0 15px;
+    position: relative;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #ff00bb;
+    transform: translateY(-3px);
+}
+
+.home {
+    height: 90vh;
+    background: url('homelander.jpg') no-repeat center center/cover;
+    background-blend-mode: darken;
+    background-color: rgba(0, 0, 0, 0.692);
+}
+.home{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.home h1 {
+
+
+    color: white;
+    padding: 20px;
+    font-size: 50px;
+}
+
+.home p {
+    color: white;
+    padding: 20px;
+    font-size: 20px;
+    max-width: 600px;
+}
+.home button {
+    padding: 15px 30px;
+    margin: 20px;
+    font-size: 18px;
+    color: white;
+    background-color: #ff00b7;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}   
+
+.home button:hover {
+    background-color: #e600a3;
+    transform: translateY(-3px);
+}
+
+.movie-container {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+}
+.ourmovies h2 {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-size: 32px;
+    color: #333;
+}
+.movie-container img {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.movie-container img:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
